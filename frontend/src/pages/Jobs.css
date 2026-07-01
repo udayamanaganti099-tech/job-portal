@@ -1,0 +1,26 @@
+.jobs-page {
+  padding-bottom: 60px;
+}
+
+.filters-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.filter-select {
+  min-width: 140px;
+}
+
+@media (max-width: 768px) {
+  .filters-bar { flex-direction: column; }
+  .filter-input, .filter-select { width: 100%; }
+  .filters-bar .btn { width: 100%; justify-content: center; }
+}

@@ -1,0 +1,183 @@
+﻿--- Database: mongodb://localhost:27017/jobportal_db ---
+
+--- USERS (5) ---
+[
+  {
+    "_id": "69b0b8eebc39142b170c2d4d",
+    "name": "uday",
+    "email": "udayreddy@gmail.com",
+    "password": "$2a$10$stAd8GVjjmmcN4topzXDten1tbqFPSqCqz07oN9Gtq.RU1Xrfm8FK",
+    "role": "jobseeker",
+    "createdAt": "2026-03-11T00:35:58.672Z",
+    "updatedAt": "2026-03-11T00:35:58.672Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b0b92dde9795529ebae525",
+    "name": "Test Recruiter",
+    "email": "recruiter@test.com",
+    "password": "$2a$10$7agf8Fh/H7/JiRqispG3GOpfFcfCE4saQiCis0zvkNYoAlYJ9PNV6",
+    "role": "recruiter",
+    "createdAt": "2026-03-11T00:37:01.403Z",
+    "updatedAt": "2026-03-11T00:37:01.403Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b0bb66bc39142b170c2d69",
+    "name": "Test Jobseeker",
+    "email": "jobseeker@test.com",
+    "password": "$2a$10$xYJ86kTvvs1QG3BLcyCOSuZPy4sasrr4NV3Rh5BrjEaoLbs/XFNB.",
+    "role": "jobseeker",
+    "createdAt": "2026-03-11T00:46:30.384Z",
+    "updatedAt": "2026-03-11T00:46:30.384Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b161be2a0a07ea579828df",
+    "name": "uday",
+    "email": "uday@gmail.com",
+    "password": "$2a$10$TJeGY41wSNrFlQk/qzkl3O/25Q3hsB3OtyFkON60bNN8XtKPMVijq",
+    "role": "jobseeker",
+    "createdAt": "2026-03-11T12:36:14.772Z",
+    "updatedAt": "2026-03-11T12:36:14.772Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b1625b2a0a07ea57982907",
+    "name": "recruiter",
+    "email": "recruiter@gmail.com",
+    "password": "$2a$10$TJt2abgt1hXcbHkNRmuir.13LB.Jw.//WO/3c1vUfmr7Qxoi8ul7.",
+    "role": "recruiter",
+    "createdAt": "2026-03-11T12:38:51.380Z",
+    "updatedAt": "2026-03-11T12:38:51.380Z",
+    "__v": 0
+  }
+]
+
+--- JOBS (5) ---
+[
+  {
+    "_id": "69b0b92dde9795529ebae527",
+    "title": "Senior Frontend Developer",
+    "company": "TechFlow Solutions",
+    "location": "Remote",
+    "salary": "$120k - $150k",
+    "description": "We are looking for an experienced React developer to lead our frontend team. You will be responsible for architecting scalable UI components and mentoring junior devs.",
+    "jobType": "Remote",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Tailwind CSS"
+    ],
+    "postedBy": "69b0b92dde9795529ebae525",
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-03-11T00:37:01.490Z",
+    "updatedAt": "2026-03-11T00:37:01.490Z"
+  },
+  {
+    "_id": "69b0b92dde9795529ebae528",
+    "title": "Backend Engineer (Node.js)",
+    "company": "DataStream Systems",
+    "location": "New York, NY",
+    "salary": "$130k - $160k",
+    "description": "Join our core platform team to build high-performance microservices using Node.js, Express, and MongoDB. Experience with Redis and Kafka is a plus.",
+    "jobType": "Full-time",
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Docker"
+    ],
+    "postedBy": "69b0b92dde9795529ebae525",
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-03-11T00:37:01.491Z",
+    "updatedAt": "2026-03-11T00:37:01.491Z"
+  },
+  {
+    "_id": "69b0b92dde9795529ebae529",
+    "title": "Full Stack Intern",
+    "company": "CloudNine Startup",
+    "location": "San Francisco, CA",
+    "salary": "$5k / month",
+    "description": "A great opportunity for students or bootcamp grads to work on real-world projects using the MERN stack. You will work closely with our senior architect.",
+    "jobType": "Internship",
+    "skills": [
+      "JavaScript",
+      "HTML/CSS",
+      "Node.js",
+      "React"
+    ],
+    "postedBy": "69b0b92dde9795529ebae525",
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-03-11T00:37:01.491Z",
+    "updatedAt": "2026-03-11T00:37:01.491Z"
+  },
+  {
+    "_id": "69b0b92dde9795529ebae52a",
+    "title": "UI/UX Designer",
+    "company": "Creative Pixel",
+    "location": "Austin, TX",
+    "salary": "$90k - $110k",
+    "description": "We need a creative designer to craft beautiful and intuitive user experiences for our fintech clients. Proficiency in Figma and Adobe Creative Suite is required.",
+    "jobType": "Contract",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "UI Design",
+      "Wireframing"
+    ],
+    "postedBy": "69b0b92dde9795529ebae525",
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-03-11T00:37:01.491Z",
+    "updatedAt": "2026-03-11T00:37:01.491Z"
+  },
+  {
+    "_id": "69b0b92dde9795529ebae52b",
+    "title": "Software Development Engineer II",
+    "company": "Amazon Web Services",
+    "location": "Seattle, WA",
+    "salary": "$160k - $200k",
+    "description": "Work on the next generation of serverless computing. You will solve complex distributed systems problems and impact millions of customers.",
+    "jobType": "Full-time",
+    "skills": [
+      "Java",
+      "Python",
+      "AWS",
+      "Distributed Systems"
+    ],
+    "postedBy": "69b0b92dde9795529ebae525",
+    "isActive": true,
+    "__v": 0,
+    "createdAt": "2026-03-11T00:37:01.491Z",
+    "updatedAt": "2026-03-11T00:37:01.491Z"
+  }
+]
+
+--- APPLICATIONS (2) ---
+[
+  {
+    "_id": "69b0bcaabc39142b170c2d8e",
+    "userId": "69b0bb66bc39142b170c2d69",
+    "jobId": "69b0b92dde9795529ebae528",
+    "status": "pending",
+    "coverLetter": "I am very interested in this Backend Engineer position. I have strong experience with Node.js and MongoDB.",
+    "createdAt": "2026-03-11T00:51:54.592Z",
+    "updatedAt": "2026-03-11T00:51:54.592Z",
+    "__v": 0
+  },
+  {
+    "_id": "69b0bdb7bc39142b170c2dae",
+    "userId": "69b0bb66bc39142b170c2d69",
+    "jobId": "69b0b92dde9795529ebae529",
+    "status": "pending",
+    "coverLetter": "i really interested in this intern",
+    "createdAt": "2026-03-11T00:56:23.312Z",
+    "updatedAt": "2026-03-11T00:56:23.312Z",
+    "__v": 0
+  }
+]
